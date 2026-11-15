@@ -109,3 +109,8 @@ Dataset: mydata.csv
 
 - Applied GeoPandas to actual Villupuram data: 169 health facilities, 9,431 roads, 124 settlements and 5 km straight-line coverage analysis.
 - Detailed work: [Week 10 README](month-03/week-10/README.md).
+### Month 3 ? Week 11: CRS and Spatial Operations
+
+- Reprojected data to EPSG:32644 and measured Villupuram district area (3,660.15 square kilometres).
+- Analysed nearest health-facility distances and 5 km straight-line coverage: 106 settlements within coverage and 18 outside.
+- Detailed work: [Week 11 README](month-03/week-11/README.md).
