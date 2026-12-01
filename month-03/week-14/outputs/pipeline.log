@@ -1,0 +1,13 @@
+2026-12-01 22:19:22,604 | INFO | STAGE 1/5: Read and validate source datasets
+2026-12-01 22:19:22,704 | INFO | Loaded boundary=1 facilities=169 settlements=124 table_rows=124
+2026-12-01 22:19:22,704 | INFO | STAGE 2/5: Build clipped 10 km grid
+2026-12-01 22:19:22,745 | INFO | STAGE 3/5: Spatial joins, nearest distance and name-based population join
+2026-12-01 22:19:22,755 | INFO | Settlement-name join matched 124/124 features; population values available for 3
+2026-12-01 22:19:22,776 | INFO | STAGE 4/5: Download Copernicus DEM and calculate raster statistic
+2026-12-01 22:19:22,782 | INFO | Downloading DEM tile Copernicus_DSM_COG_30_N11_00_E080_00_DEM
+2026-12-01 22:19:24,134 | WARNING | DEM tile unavailable (likely ocean/no-data): Copernicus_DSM_COG_30_N11_00_E080_00_DEM
+2026-12-01 22:19:25,608 | INFO | STAGE 5/5: Quality checks and exports
+2026-12-01 22:19:25,610 | WARNING | Population coverage is incomplete: only 3 of 124 settlements have population values
+2026-12-01 22:19:25,648 | INFO | Created 56 records
+2026-12-01 22:19:26,267 | INFO | RESULTS grid_cells=56 facilities_assigned=169 settlements_assigned=124 population_total=65000 mean_elevation_m=67.37
+2026-12-01 22:19:26,268 | INFO | PIPELINE COMPLETED

@@ -1,0 +1,19 @@
+﻿# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# GIS temporary and downloaded raster files
+*.tif
+*.tiff
+*.aux.xml
+*.ovr
+
+# Keep previously excluded Week 13 source data local
+/month-03/week-13/data/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

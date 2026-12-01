@@ -1,4 +1,4 @@
-# geodev-lab-project
+﻿# geodev-lab-project
 GeoDev Africa – Villupuram GIS Project
 
 # geodev-lab-project
@@ -116,3 +116,10 @@ Dataset: mydata.csv
 - Detailed work: [Week 11 README](month-03/week-11/README.md).
 
 - Week 13: Batch processing. my_batch.py processes GeoPackage files for every file in a folder and logs each run. See [Week 13 README](month-03/week-13/README.md).
+
+- Week 14: Pipeline. One command builds healthcare accessibility and terrain indicators for Villupuram.
+
+### Month 3 reflection
+
+The Month 3 work helped me understand how vector, tabular and raster data can be combined in one GIS workflow. Spatial joins and nearest-facility analysis are clearer to me, while raster statistics and the effects of grid size still need practice. The Week 14 pipeline calculates facility, settlement, population and elevation indicators for Villupuram; the generated log and CSV provide the actual findings.
+

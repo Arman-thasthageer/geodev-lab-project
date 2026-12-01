@@ -1,4 +1,4 @@
-# Week 2 — Data Notes
+﻿# Week 2 — Data Notes
 
 ## Project
 
@@ -107,3 +107,19 @@ Which settlements in Villupuram district, Tamil Nadu, are more than 5 km by road
 ## Week 2 Summary
 
 The project data has been obtained from real sources and prepared for GIS analysis. OpenStreetMap data provides settlement, health-facility and road information, while Census data provides population information. The datasets will be inspected and combined in later weeks to assess healthcare accessibility.
+
+
+## Week 14 input sources
+
+# Month 3 data notes
+
+| Input | Source / description |
+|---|---|
+| `week-14/data/input/villupuram_boundary.gpkg` | Copied from the existing processed Villupuram boundary GeoPackage in `data/processed`. |
+| `week-14/data/input/health_facilities.gpkg` | Copied from the existing clipped health-facilities GeoPackage in `data/processed`. |
+| `week-14/data/input/settlements.gpkg` | Copied from the existing clipped settlements GeoPackage in `data/processed`. |
+| `week-14/data/input/settlements_population.csv` | Copied from Month 3 Week 10 `settlements_accessibility_population.csv`; joined by settlement name. |
+| Copernicus GLO-90 DEM | Downloaded automatically at runtime from the public AWS Open Data bucket. Details: https://registry.opendata.aws/copernicus-dem/ and https://copernicus-dem-30m.s3.amazonaws.com/readme.html |
+
+Vector processing uses EPSG:32644. The DEM is sampled after transforming grid polygons to EPSG:4326. DEM cache is stored outside the repository under the user's local application-data folder.
+
