@@ -114,3 +114,5 @@ Dataset: mydata.csv
 - Reprojected data to EPSG:32644 and measured Villupuram district area (3,660.15 square kilometres).
 - Analysed nearest health-facility distances and 5 km straight-line coverage: 106 settlements within coverage and 18 outside.
 - Detailed work: [Week 11 README](month-03/week-11/README.md).
+
+- Week 13: Batch processing. my_batch.py processes GeoPackage files for every file in a folder and logs each run. See [Week 13 README](month-03/week-13/README.md).

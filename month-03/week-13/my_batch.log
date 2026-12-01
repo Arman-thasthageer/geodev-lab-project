@@ -1,0 +1,32 @@
+2026-12-01 20:21:30,878 | INFO | Independent batch started | folder=C:\Users\Ermus\Desktop\geodev\month-03\week-13\data\input | files=4
+2026-12-01 20:21:30,940 | INFO | SUCCESS health_facilities_utm44_clipped.gpkg | features=169 | geometry=Point | CRS=EPSG:32644 | invalid=0
+2026-12-01 20:21:31,196 | INFO | SUCCESS roads_utm44_clipped.gpkg | features=9431 | geometry=MultiLineString | CRS=EPSG:32644 | invalid=0
+2026-12-01 20:21:31,211 | INFO | SUCCESS settlements_utm44_clipped.gpkg | features=124 | geometry=Point, Polygon | CRS=EPSG:32644 | invalid=0
+2026-12-01 20:21:31,223 | INFO | SUCCESS villupuram_boundary_utm44.gpkg | features=1 | geometry=MultiPolygon | CRS=EPSG:32644 | invalid=0
+2026-12-01 20:21:31,224 | ERROR | FAILED deliberate_missing_file.gpkg | DataSourceError: C:\Users\Ermus\Desktop\geodev\month-03\week-13\data\input\deliberate_missing_file.gpkg: No such file or directory
+Traceback (most recent call last):
+  File "C:\Users\Ermus\Desktop\geodev\month-03\week-13\my_batch.py", line 26, in inspect_geopackage
+    gdf = gpd.read_file(path)
+  File "C:\Users\Ermus\Desktop\geodev\.venv\Lib\site-packages\geopandas\io\file.py", line 322, in _read_file
+    return _read_file_pyogrio(
+        filename, bbox=bbox, mask=mask, columns=columns, rows=rows, **kwargs
+    )
+  File "C:\Users\Ermus\Desktop\geodev\.venv\Lib\site-packages\geopandas\io\file.py", line 582, in _read_file_pyogrio
+    return pyogrio.read_dataframe(path_or_bytes, bbox=bbox, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ermus\Desktop\geodev\.venv\Lib\site-packages\pyogrio\geopandas.py", line 382, in read_dataframe
+    result = read_func(
+        path_or_buffer,
+    ...<15 lines>...
+        **kwargs,
+    )
+  File "C:\Users\Ermus\Desktop\geodev\.venv\Lib\site-packages\pyogrio\raw.py", line 200, in read
+    return ogr_read(
+        get_vsi_path_or_buffer(path_or_buffer),
+    ...<15 lines>...
+        datetime_as_string=datetime_as_string,
+    )
+  File "pyogrio/_io.pyx", line 1708, in pyogrio._io.ogr_read
+  File "pyogrio/_io.pyx", line 290, in pyogrio._io.ogr_open
+pyogrio.errors.DataSourceError: C:\Users\Ermus\Desktop\geodev\month-03\week-13\data\input\deliberate_missing_file.gpkg: No such file or directory
+2026-12-01 20:21:31,232 | INFO | Independent batch finished | total=5 | success=4 | failed=1

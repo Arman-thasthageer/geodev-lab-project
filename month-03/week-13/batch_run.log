@@ -1,0 +1,10 @@
+2026-12-01 20:22:01,973 | INFO | Batch conversion started. Input folder: C:\Users\Ermus\Desktop\geodev\month-03\week-13\data\input
+2026-12-01 20:22:02,040 | INFO | Egbeda fix check: no exact Egbeda value found in candidate name/admin fields
+2026-12-01 20:22:02,076 | INFO | SUCCESS health_facilities_utm44_clipped.gpkg | features=169 | invalid_repaired=0 | Egbeda_normalized=0 | output=health_facilities_utm44_clipped_epsg4326.gpkg
+2026-12-01 20:22:02,337 | INFO | Egbeda fix check: no exact Egbeda value found in candidate name/admin fields
+2026-12-01 20:22:02,720 | INFO | SUCCESS roads_utm44_clipped.gpkg | features=9431 | invalid_repaired=0 | Egbeda_normalized=0 | output=roads_utm44_clipped_epsg4326.gpkg
+2026-12-01 20:22:02,737 | INFO | Egbeda fix check: no exact Egbeda value found in candidate name/admin fields
+2026-12-01 20:22:02,762 | INFO | SUCCESS settlements_utm44_clipped.gpkg | features=124 | invalid_repaired=0 | Egbeda_normalized=0 | output=settlements_utm44_clipped_epsg4326.gpkg
+2026-12-01 20:22:02,770 | INFO | Egbeda fix check: no exact Egbeda value found in candidate name/admin fields
+2026-12-01 20:22:02,797 | INFO | SUCCESS villupuram_boundary_utm44.gpkg | features=1 | invalid_repaired=0 | Egbeda_normalized=0 | output=villupuram_boundary_utm44_epsg4326.gpkg
+2026-12-01 20:22:02,801 | INFO | Batch conversion finished | total=4 | success=4 | failed=0

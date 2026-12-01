@@ -1,0 +1,6 @@
+file,status,feature_count,geometry_types,crs,invalid_geometries,error
+health_facilities_utm44_clipped.gpkg,SUCCESS,169,Point,EPSG:32644,0,
+roads_utm44_clipped.gpkg,SUCCESS,9431,MultiLineString,EPSG:32644,0,
+settlements_utm44_clipped.gpkg,SUCCESS,124,"Point, Polygon",EPSG:32644,0,
+villupuram_boundary_utm44.gpkg,SUCCESS,1,MultiPolygon,EPSG:32644,0,
+deliberate_missing_file.gpkg,FAILED,0,,,,DataSourceError: C:\Users\Ermus\Desktop\geodev\month-03\week-13\data\input\deliberate_missing_file.gpkg: No such file or directory
